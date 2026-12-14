@@ -506,7 +506,7 @@ Download files, in `/home/user/project/downloads/`:
 | File | Size | What is inside |
 |---|---|---|
 | `1_datasets_used_processed.zip` | 94 MB | The exact test data used: 1,600 MMMC items, 800 COCO-CF items, and all clean + damaged images |
-| `2_MMMC_original_test.zip` | 662 MB | The full original MMMC test set (4,000 questions with images) |
+| `2a_MMMC_original_part1.zip` + `2b_MMMC_original_part2.zip` | 404 + 264 MB | The full original MMMC test set (4,000 questions with images), in 2 parts; unzip both into the same folder |
 | `3_COCO_CF_original_captions.zip` | 0.8 MB | All 17,409 original COCO-CF caption pairs |
 | `4_full_project_code_results_paper.zip` | 96 MB | The whole project: code, processed data, all results, figures, reports, paper |
 
