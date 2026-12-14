@@ -1,0 +1,25 @@
+alpha,method,viol_worst_dir_any_order,viol_worst_group_any_order,viol_all_any_order,viol_sel_worst_group_any_order,viol_sel_all_any_order
+0.05,B: uncertainty-abstain (marginal),0.97,0.97,0.08,1.0,1.0
+0.05,Ours-C1+: per-direction + both-bad,0.08,0.08,0.0,0.6,0.97
+0.05,"Ours-C1: referee, per-direction",0.08,0.08,0.0,0.6,0.97
+0.05,"Ours-C2: per-direction, both orders",0.02,0.02,0.0,0.6,0.97
+0.05,"Ours-P3: referee, marginal CRC",0.76,0.76,0.11,1.0,1.0
+0.05,"Ours-full: per-direction + both-bad, both orders",0.02,0.02,0.0,0.6,0.97
+0.05,Sel-B: uncertainty-abstain (selective),0.0,0.0,0.0,0.0,0.0
+0.05,"Sel-full: per-group selective, both orders",0.0,0.0,0.0,0.0,0.0
+0.1,B: uncertainty-abstain (marginal),1.0,1.0,0.03,1.0,1.0
+0.1,Ours-C1+: per-direction + both-bad,0.09,0.09,0.0,0.89,0.97
+0.1,"Ours-C1: referee, per-direction",0.13,0.13,0.01,0.89,0.97
+0.1,"Ours-C2: per-direction, both orders",0.07,0.07,0.0,0.83,0.97
+0.1,"Ours-P3: referee, marginal CRC",0.35,0.85,0.12,1.0,1.0
+0.1,"Ours-full: per-direction + both-bad, both orders",0.07,0.07,0.0,0.83,0.97
+0.1,Sel-B: uncertainty-abstain (selective),0.0,0.0,0.0,0.0,0.0
+0.1,"Sel-full: per-group selective, both orders",0.0,0.0,0.0,0.0,0.0
+0.2,B: uncertainty-abstain (marginal),1.0,1.0,0.13,1.0,1.0
+0.2,Ours-C1+: per-direction + both-bad,0.0,0.09,0.0,1.0,1.0
+0.2,"Ours-C1: referee, per-direction",0.22,0.96,0.32,1.0,1.0
+0.2,"Ours-C2: per-direction, both orders",0.01,0.42,0.0,1.0,0.99
+0.2,"Ours-P3: referee, marginal CRC",0.11,1.0,0.21,1.0,1.0
+0.2,"Ours-full: per-direction + both-bad, both orders",0.0,0.07,0.0,1.0,0.99
+0.2,Sel-B: uncertainty-abstain (selective),0.0,0.0,0.0,0.0,0.0
+0.2,"Sel-full: per-group selective, both orders",0.0,0.0,0.0,0.0,0.0

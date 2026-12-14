@@ -1,0 +1,11 @@
+ablation,viol,coverage,cov_agree
+"full method (default: tau_q=.5, delta=.1, 200 cal images)",0.09,0.21725625,0.2692
+quality threshold tau_q=0.3,0.09,0.22095625000000002,0.26925
+quality threshold tau_q=0.7,0.04,0.20141874999999998,0.253425
+"no quality routing (always follow image, per-group calibration)",0.0,0.07393124999999999,0.010125
+calibrate on picture-first order only (no C2),0.09,0.21725625,0.2692
+only two directions (no both-bad group),0.09,0.22223125000000002,0.27355
+calibration size 50 images,0.02,0.14099375,0.141
+calibration size 100 images,0.01,0.18134375000000003,0.209425
+delta=0.05,0.04,0.19369374999999997,0.23010000000000003
+delta=0.2,0.19,0.2327,0.29197499999999993

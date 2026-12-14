@@ -1,0 +1,29 @@
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:  29%|██▊       | 235/824 [00:00<00:00, 2348.29it/s]Loading weights:  57%|█████▋    | 470/824 [00:00<00:00, 2263.61it/s]Loading weights: 100%|██████████| 824/824 [00:00<00:00, 3209.26it/s]
+qwen3b 2400 probes to run
+/home/user/project/.venv/lib/python3.13/site-packages/transformers/models/qwen2_vl/image_processing_qwen2_vl.py:129: FutureWarning: Passing `min_pixels` and `max_pixels` to a processor call is deprecated and will be removed in v5.23. Pass in `size={'longest_edge': xxx, 'shortest_edge': xxx} to override the target size.`
+  warnings.warn(
+0/2400 3s
+100/2400 312s
+200/2400 550s
+300/2400 787s
+400/2400 1015s
+500/2400 1242s
+600/2400 1467s
+700/2400 1707s
+800/2400 1939s
+900/2400 2175s
+1000/2400 2404s
+1100/2400 2638s
+1200/2400 2866s
+1300/2400 3095s
+1400/2400 3322s
+1500/2400 3560s
+1600/2400 3785s
+1700/2400 4021s
+1800/2400 4246s
+1900/2400 4475s
+2000/2400 4702s
+2100/2400 4933s
+2200/2400 5163s
+2300/2400 5388s
+done 5606.503116369247

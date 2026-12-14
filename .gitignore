@@ -1,0 +1,10 @@
+.venv/
+models/
+data/MMMC/
+data/cococf/
+data/GIB-200K/
+downloads/
+paper/*.tar.gz
+__pycache__/
+*.pyc
+results/RUN_DONE*

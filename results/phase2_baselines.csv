@@ -1,0 +1,9 @@
+model,policy,err_all,err_agree,err_text_wrong,err_image_wrong,err_both_bad
+smol500m,always_image,0.4075,0.51,0.1225,0.9925,0.005
+smol500m,always_text,0.5,0.0,1.0,0.0,1.0
+smol500m,route_by_quality(AITHER-like),0.40875,0.495,0.1425,0.3375,0.66
+smol500m,avg_orders_image,0.4,0.415,0.19,0.99,0.005
+qwen3b,always_image,0.373125,0.305,0.205,0.98,0.0025
+qwen3b,always_text,0.5,0.0,1.0,0.0,1.0
+qwen3b,route_by_quality(AITHER-like),0.38125,0.2875,0.2375,0.0,1.0
+qwen3b,avg_orders_image,0.398125,0.4875,0.115,0.99,0.0

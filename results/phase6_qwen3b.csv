@@ -1,0 +1,7 @@
+alpha,method,fact_risk,viol,true_kept,false_caught
+0.05,per-fact referee (ours),0.022175000000000004,0.01,0.06622499999999999,0.256475
+0.05,whole-answer referee,0.0,0.0,0.0,0.0
+0.1,per-fact referee (ours),0.050774999999999994,0.0,0.15325,0.298875
+0.1,whole-answer referee,0.046799999999999994,0.0,0.0,0.09359999999999999
+0.2,per-fact referee (ours),0.097675,0.0,0.284825,0.330925
+0.2,whole-answer referee,0.1470125,0.0,0.005825,0.2882

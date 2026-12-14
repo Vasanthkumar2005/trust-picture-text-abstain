@@ -1,0 +1,11 @@
+                                                       ablation  viol  coverage  cov_agree
+      full method (default: tau_q=.5, delta=.1, 200 cal images)  0.07     0.133      0.224
+                                    quality threshold tau_q=0.3  0.07     0.133      0.224
+                                    quality threshold tau_q=0.7  0.07     0.121      0.219
+no quality routing (always follow image, per-group calibration)  0.06     0.025      0.003
+                  calibrate on picture-first order only (no C2)  0.09     0.145      0.239
+                        only two directions (no both-bad group)  0.07     0.135      0.225
+                                     calibration size 50 images  0.04     0.105      0.167
+                                    calibration size 100 images  0.07     0.133      0.224
+                                                     delta=0.05  0.04     0.119      0.202
+                                                      delta=0.2  0.07     0.149      0.245

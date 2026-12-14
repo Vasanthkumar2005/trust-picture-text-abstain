@@ -1,0 +1,14 @@
+,qwen3b,smol500m
+n_items,800.0,800.0
+AUROC_premise_image_first,0.8270625,0.732425
+Acc_premise_image_first,0.745,0.6025
+ECE_image_first,0.06109826090192657,0.2100864305777941
+AUROC_premise_claim_first,0.766125,0.5055625
+Acc_premise_claim_first,0.71,0.495
+ECE_claim_first,0.06109730156138539,0.18310923999175432
+AUROC_premise_avg_orders,0.838225,0.649975
+order_gap_mean_abs,0.1417585553023673,0.23894526609539754
+order_flip_rate,0.22,0.3025
+AUROC_quality_clean_vs_damaged,0.9688375,0.943975
+AUROC_blank_prior_true_vs_false,0.57945,0.5113625
+AUROC_premise_on_damaged,0.539825,0.517275

@@ -1,0 +1,9 @@
+{
+ "accept_rate_false_fact_alone_clean": 0.1225,
+ "accept_rate_true_fact_alone_clean": 0.49,
+ "accept_rate_mixed_description_clean": 0.3275,
+ "mean_p_false_alone_clean": 0.18158024527074304,
+ "mean_p_mixed_clean": 0.41656669933348894,
+ "mean_p_true_alone_clean": 0.4653665654244833,
+ "share_mixed_higher_than_false_alone_clean": 0.885
+}
